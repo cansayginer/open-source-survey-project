@@ -1,1 +1,26 @@
+---
+title: "Open Source Survey Project"
+author: "Can Saygıner"
+format: html
+---
 
+# Introduction
+
+This is a sample Quarto report.
+
+## Summary
+
+This project demonstrates:
+
+- Google Forms
+- R
+- Quarto
+- GitHub
+
+## R Example
+
+```{r}
+x <- c(10,20,30,40,50)
+
+mean(x)
+```
